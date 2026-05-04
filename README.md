@@ -1,2 +1,4 @@
 # Repositorio-al-pedo
-mi repositorio para romper
+Quiero que que?
+version de pc 
+escribido en nano 
